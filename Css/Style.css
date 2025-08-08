@@ -1,0 +1,207 @@
+/* linear-gradient(to top,#4c76ff,#ba4efc,#f454ff)*/
+
+
+.bg_color{
+    -fx-background-color: transparent;
+}
+
+.bg_color:hover{
+    -fx-background-color: black;
+}
+
+.btn_bg_color{
+     -fx-background-color:  transparent;
+}
+
+.btn_bg_color:hover{
+     -fx-background-color: darkorchid;
+}
+
+.btn_bg_color.active {
+    -fx-background-color: darkorchid; /* Your desired active color */
+}
+
+.stackPane_bg{
+    -fx-background-color: transparent;
+}
+.stackPane_bg:hover{
+    -fx-background-color: black;
+}
+.text_color{
+    -fx-text-fill: white;
+}
+
+.text_color:hover{
+    -fx-text-fill: pink;
+}
+
+.border_radius{
+    -fx-background-radius: 5px;
+}
+
+/*.table-view {
+    -fx-background-color: #8de8f7;
+    -fx-border-color: black;
+    -fx-table-cell-border-color: transparent;
+    -fx-focus-color: transparent;
+}*/
+.table-view .column-header-background {
+    
+    -fx-max-height: 0;
+     -fx-pref-height: 0;
+      -fx-mix-height: 0;
+      visibility:hidden;
+    
+}
+.table-view {
+    -fx-background-color:black;
+    -fx-table-cell-border-color: transparent;
+    -fx-control-inner-background:black ; 
+/*    -fx-control-inner-background-alt: #ba4efc ;*/
+    -fx-selection-bar:#ba4efc ;
+    -fx-selection-bar-text:#ee07fa;
+   
+}
+.table-column {
+    -fx-alignment: CENTER-LEFT;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ee07fa;
+}
+
+.table-view .scroll-bar:vertical,
+.table-view .scroll-bar:horizontal {
+    -fx-opacity: 0;
+    -fx-max-width: 0;
+    -fx-max-height: 0;
+}
+
+.glassy-pane {
+    -fx-background-radius: 15; 
+    -fx-border-color: rgba(255, 255, 255, 0.5); 
+    -fx-border-width: 5;
+    -fx-border-radius: 15;
+}
+#loginPane {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 20;
+    -fx-effect: dropshadow(gaussian, #000000, 15, 0.2, 0, 3);
+}
+
+#loginTitle {
+    -fx-font-size: 50px;
+    -fx-text-fill:  white;
+    -fx-font-weight: bold;
+    -fx-font-family: Georgia;
+}
+
+#usernameField, #passwordField {
+    -fx-background-color: rgba(255, 255, 255, 0.4);
+    -fx-background-radius: 20;
+    -fx-font-weight: bold;
+    -fx-border-color: transparent;
+    -fx-text-fill: black;
+    -fx-prompt-text-fill: #000000;
+    -fx-font-size: 18px;
+    -fx-padding: 8;
+}
+.side_anchor{
+    -fx-background-color: #353A56;
+    -fx-background-radius: 20px;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-border-style: solid;
+}
+.btn_home{
+    -fx-background-color: purple;
+    -fx-background-radius: 20px;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #141313;
+}
+.white_bg{
+    -fx-background-color: #fff;
+    -fx-background-radius: 10px;
+}
+.shadow{
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4),4,0,0,0);
+}
+
+.card{
+    -fx-background-color:linear-gradient(to right,#2e4d39, #396b57);
+    -fx-background-radius: 5px;
+}
+
+.left-pane{
+    -fx-background-color: #D3D3D3;
+}
+.search-box{
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 100;
+}
+.transparent{
+    -fx-background-color: rgba(0,0,0,0);
+}
+.search-button{
+    -fx-background-color: #828282;
+    -fx-background-radius: 30;
+}
+.shadow{
+    -fx-effect: dropshadow(three-pass-box,rgba(0,0,0,0.1),10,0,0,10);
+}
+.media-items{
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 30;
+}
+
+.window-button {
+    -fx-font-size: 14px;
+    -fx-background-color: transparent;
+    
+    -fx-font-weight: bold;
+    -fx-padding: 5 10 5 10;
+}
+
+#btnClose:hover {
+    -fx-background-color: #e74c3c;
+}
+
+#btnMinimize:hover, #btnMaximize:hover {
+    -fx-background-color: #f9f9f9;
+}
+
+.window-button-login{
+    -fx-font-size: 14px;
+    -fx-background-color: transparent;
+    -fx-padding: 5 10 5 10;
+    -fx-text-fill: white;
+}
+#btnLoginClose:hover {
+    -fx-background-color: #e74c3c;
+}
+
+#btnLoginMinimize:hover, #btnLoginMaximize:hover {
+    -fx-background-color: #f9f9f9;
+    -fx-text-fill: black;
+}
+
+.neon-button {
+    -fx-background-color: black;
+    -fx-text-fill: hotpink;
+    -fx-border-color: hotpink;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-effect: dropshadow(gaussian, transparent, 0, 0, 0, 0);
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.neon-button:hover {
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, hotpink, 10, 0.5, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
